@@ -2,7 +2,7 @@ Welcome to the vue2-dragula wiki!
 
 The following examples and recipes are currently available 
 
-- [Small examples and recipes](https://github.com/kristianmandrup/vue2-dragula/wiki/Usage-examples)
+- [Small examples and recipes](https://github.com/kristianmandrup/vue2-dragula/wiki/Examples-and-recipes)
 
 ## VueX integration
 
